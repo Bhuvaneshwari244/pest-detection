@@ -60,7 +60,7 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
+## How can I deploy this project? 
 
 Simply open [Lovable](https://lovable.dev/projects/7c0cf6fa-4901-45ca-83a4-b80f67bd4206) and click on Share -> Publish.
 
