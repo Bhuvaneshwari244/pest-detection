@@ -14,7 +14,7 @@ Simply visit the [Lovable Project](https://lovable.dev/projects/7c0cf6fa-4901-45
 
 Changes made via Lovable will be committed automatically to this repo.  
 
-**Use your preferred IDE**
+**Use your preferred IDE** 
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
