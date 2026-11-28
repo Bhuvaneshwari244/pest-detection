@@ -1,6 +1,6 @@
 # Welcome to your Lovable project
 
-## Project info
+## Project info 
 
 **URL**: https://lovable.dev/projects/7c0cf6fa-4901-45ca-83a4-b80f67bd4206
 
