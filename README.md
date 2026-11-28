@@ -12,7 +12,7 @@ There are several ways of editing your application.
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/7c0cf6fa-4901-45ca-83a4-b80f67bd4206) and start prompting.
 
-Changes made via Lovable will be committed automatically to this repo. 
+Changes made via Lovable will be committed automatically to this repo.  
 
 **Use your preferred IDE**
 
