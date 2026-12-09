@@ -8,7 +8,7 @@
 
 There are several ways of editing your application.
 
-**Use Lovable**
+**Use Lovable** 
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/7c0cf6fa-4901-45ca-83a4-b80f67bd4206) and start prompting.
 
