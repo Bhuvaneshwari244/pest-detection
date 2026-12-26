@@ -69,7 +69,7 @@ The objective of this project is to develop an intelligent pest detection applic
 
 The home page introduces the PeanutGuard AI application and explains its purpose.
 
-Features:
+Features: 
 
 - Project introduction
 - AI-based pest management overview
