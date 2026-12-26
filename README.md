@@ -58,7 +58,7 @@ The objective of this project is to develop an intelligent pest detection applic
 - Analyze damage symptoms such as holes, discoloration, curling, and wilting.
 - Provide comprehensive analysis of pests and crop damage.
 - Display confidence scores and severity levels.
-- Generate recommendations for integrated pest management.
+- Generate recommendations for integrated pest management. 
 - Maintain a history of previously analyzed images.
 - Store detection information in a cloud database.
 - Provide technical and research documentation through the application.
