@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Tailwind%20CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white" />
 </p>
-
+ 
 <p align="center">
   <strong>Project Domain:</strong> Artificial Intelligence | Smart Agriculture | Computer Vision<br/>
   <strong>Programming Languages:</strong> TypeScript, JavaScript, SQL<br/>
